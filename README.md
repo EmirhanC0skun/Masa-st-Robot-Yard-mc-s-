@@ -97,7 +97,7 @@ USB ses kartı (KULAKLIK çıkışı, yeşil) ──aux kablo──► PAM8403 (
                                      Jetson pin 4 (5V) + pin 9 (GND)
 ```
 
-| Bağlantı | Nereden | Nereye |
+| Bağlantı | Nereden | Nereye | 
 |---|---|---|
 | Aux kablo | Ses kartının **kulaklık** çıkışı | Serbest fişin **ucu** → amfi **L**, **gövdesi** → amfi **G** (ortadaki halka boş) |
 | Amfi gücü | Jetson pin **4** (5V), pin **9** (GND) | Amfi **Power +**, **Power −** (erkek-dişi jumper) |
